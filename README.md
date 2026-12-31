@@ -28,6 +28,8 @@ C++ · Swift · SwiftUI · Python · TypeScript · ESP32/ESP8266 · MQTT · Home
 
 ### 📫 Contact
 
+🇩🇪 Based in Bavaria, Germany · I speak German and English
+
 [miedl.online](https://miedl.online) · [LinkedIn](https://www.linkedin.com/in/stefanmiedl/)
 
 <a href="https://www.buymeacoffee.com/cybdis">
