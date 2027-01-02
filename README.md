@@ -26,7 +26,7 @@ Pairs well with my [Flower Card (Mod)](https://github.com/CybDis/lovelace-flower
 
 ### 🛠️ Tools I use
 
-C++ · Swift · SwiftUI · Python · TypeScript · ESP32/ESP8266 · MQTT · Home Assistant
+C++ · C# · Swift · SwiftUI · Python · TypeScript · ESP32/ESP8266 · MQTT · Home Assistant
 
 ### 📫 Contact
 
