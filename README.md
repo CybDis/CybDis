@@ -20,7 +20,7 @@ Pairs well with my [Flower Card (Mod)](https://github.com/CybDis/lovelace-flower
 ### 📱 Apps
 
 - **[WorkoutPad](https://workoutpad.app)** – strength training log for iPhone and Apple Watch ([App Store](https://apps.apple.com/app/id6840276076))
-- **[TankWeg](https://tankweg.eu)** 🇩🇪 🇦🇹 – is the detour to the cheaper gas station worth it? For iPhone and Android, coming soon
+- **[TankWeg](https://tankweg.eu)** 🇩🇪 🇦🇹 – is the detour to the cheaper gas station worth it? For iPhone and Android, coming soon (Germany and Austria only)
 - **[SimHub](https://github.com/CybDis/SimHub)** – macOS menu bar app to monitor and control all iOS and watchOS simulators
 - **[GO Contact Sync Mod](https://sourceforge.net/projects/googlesyncmod/)** – open-source Windows app in C# that syncs Outlook contacts and calendars with Google (co-maintainer)
 
